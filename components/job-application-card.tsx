@@ -1,4 +1,5 @@
-import { Column, JobApplication } from "@/lib/models/models.types";
+"use client"
+import { Column, JobApplication} from "@/lib/models/models.types";
 import { Card, CardContent } from "./ui/card";
 
 interface JobApplicationCardProps {
