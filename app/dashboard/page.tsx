@@ -1,4 +1,3 @@
-
 import KanbanBoard from "@/components/kanban-board";
 import { getSession } from "@/lib/auth/auth";
 import connectDB from "@/lib/db";
@@ -18,7 +17,10 @@ export default async function Dashboard() {
     name: "Job Hunt",
   }).populate({
     path: "columns",
-  })
+     populate: {
+      path: "jobApplications",
+    },
+  });
 
   return (
     <div className="min-h-screen bg-white">
@@ -27,7 +29,10 @@ export default async function Dashboard() {
           <h1 className="text-3xl font-bold text-black">{board.name}</h1>
           <p className="text-gray-600">Track your job applications</p>
         </div>
-        <KanbanBoard board={JSON.parse(JSON.stringify(board))} userId={session.user.id}/>
+        <KanbanBoard
+          board={JSON.parse(JSON.stringify(board))}
+          userId={session.user.id}
+        />
       </div>
     </div>
   );
