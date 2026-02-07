@@ -116,7 +116,7 @@ export default function CreateJobApplicationDialog({
                   }
                 />
               </div>
-              <div space-y-2>
+              <div className="space-y-2">
                 <Label htmlFor="salary">Salary</Label>
                 <Input
                   id="salary"
@@ -128,10 +128,11 @@ export default function CreateJobApplicationDialog({
                 />
               </div>
             </div>
-            <div>
+            <div className="space-y-2">
               <Label htmlFor="jobUrl">Job URL</Label>
               <Input
                 id="jobUrl"
+                type="url"
                 placeholder="https://..."
                 value={formData.jobUrl}
                 onChange={(e) =>
@@ -140,8 +141,8 @@ export default function CreateJobApplicationDialog({
               />
             </div>
 
-            <div>
-              <Label htmlFor="tags">Tabs (comma-separated)</Label>
+            <div className="space-y-2">
+              <Label htmlFor="tags">Tags (comma-separated)</Label>
               <Input
                 id="tags"
                 placeholder="React, Tailwind, High Pay"
@@ -152,7 +153,7 @@ export default function CreateJobApplicationDialog({
               />
             </div>
 
-            <div>
+            <div className="space-y-2">
               <Label htmlFor="description">Description</Label>
               <Textarea
                 id="description"
@@ -165,7 +166,7 @@ export default function CreateJobApplicationDialog({
               />
             </div>
 
-            <div>
+            <div className="space-y-2">
               <Label htmlFor="notes">Notes</Label>
               <Textarea
                 id="notes"

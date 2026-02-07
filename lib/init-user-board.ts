@@ -53,7 +53,7 @@ export async function initializeUserBoard(userId: string) {
 
     board.columns = columns.map((col) => col._id);
     await board.save();
-
+    return board;
   } catch (err) {
     throw err;
   }
